@@ -6,7 +6,26 @@ Any other item customization is self explanatory (More Information will be added
 
 ## Change Log
 
-### v4 Changes (04/13/2018)
+### v4 Changes (Last Updated: 05/09/2018)
+- [a3fda2b](https://github.com/brainsynder-Dev/SimplePets/commit/a3fda2b08b7167285b613113e51c04a8bcdee711) Code tweak for PathfinderGoals (@Thatsmusic99)
+- [0bd7c42](https://github.com/brainsynder-Dev/SimplePets/commit/0bd7c42025bda239ce0459fc4a0d88a89aedad8c) (Small) update for Pet.java (mounting) (@Thatsmusic99)
+- [a538701](https://github.com/brainsynder-Dev/SimplePets/commit/a538701938ff87bf40cabef806318cec4e8ba185) Small fix (@brainsynder-Dev)
+- [7e90341](https://github.com/brainsynder-Dev/SimplePets/commit/7e903411c4a09c25222d7043d55dcad0a8ad42c3) Temp. NPE fix (specifically for NPCs) (@Thatsmusic99)
+- [aaea183](https://github.com/brainsynder-Dev/SimplePets/commit/aaea183cc428dc572ce4f4a96b76dd712d007d62) Temporary code removal for PetOwner (@Thatsmusic99)
+- [8e57dcc](https://github.com/brainsynder-Dev/SimplePets/commit/8e57dcce04d115ea7425f0d9532ce04398c0aafa) Fixed NPE that Paper decides to throw (@Thatsmusic99)
+- [38fd3fe](https://github.com/brainsynder-Dev/SimplePets/commit/38fd3fe3eaf5dc0e8575dce352ff917f8b37cf84) And also, armor stands not being able to jump over blocks fixed (@Thatsmusic99)
+- [725b54a](https://github.com/brainsynder-Dev/SimplePets/commit/725b54a4ccf05045ccf85d4b7a945feaa379930c) Small change to PetOwner#getPlayer (@Thatsmusic99)
+- [9849b01](https://github.com/brainsynder-Dev/SimplePets/commit/9849b014c21b3eb534fdb96c65062157dbe86d78) Woops... forgot to remove the Config option for the "pool size" (@brainsynder-Dev)
+- [8f1001f](https://github.com/brainsynder-Dev/SimplePets/commit/8f1001f26fb46a93816ff986feadcd4405fd8863) Changed MySQL System (Removed ConnectionPool) (@brainsynder-Dev)
+- [c42f90d](https://github.com/brainsynder-Dev/SimplePets/commit/c42f90d2a92b72e28f5c41c63c4b853332b3439b) Fixed issue with Menu code (@brainsynder-Dev)
+- [9c3d456](https://github.com/brainsynder-Dev/SimplePets/commit/9c3d456f404b94058514e042a658207336ac11be) + And also for 1.11.2 because I forgot that. (@Thatsmusic99)
+- [098cb5e](https://github.com/brainsynder-Dev/SimplePets/commit/098cb5e67238ce3a42c08d3eb02c10132b47fde9) Confirmed #20 and #22 fix (@Thatsmusic99)
+- [293c73b](https://github.com/brainsynder-Dev/SimplePets/commit/293c73bd51e929b9f06a7e8b474879bc7f6d1122) + Should help with performance (@Thatsmusic99)
+- [014623d](https://github.com/brainsynder-Dev/SimplePets/commit/014623de9ed7af368e41253628f9ac2f7f7188be) Listeners (for getPetOwner) made async (@Thatsmusic99)
+- [164c677](https://github.com/brainsynder-Dev/SimplePets/commit/164c6778cd06d40ba3814591dc2e39e953a3345c) Slight code movearound (efficiency improvement?) (@Thatsmusic99)
+- [0e03b30](https://github.com/brainsynder-Dev/SimplePets/commit/0e03b3016bf5caab1b01000d4637830efb1c6c00) Also temp. disabled Shulker riding (@Thatsmusic99)
+- [123df60](https://github.com/brainsynder-Dev/SimplePets/commit/123df6099a75f26beefa2bc39f37b90fcaa057f5) Possible fix for Paper overflow/crash (@Thatsmusic99)
+- [49a5cc8](https://github.com/brainsynder-Dev/SimplePets/commit/49a5cc8b511d3c15a1fde50d63a4f8f6e2292db3) Fixed issue with "Remove-Pet-If-No-Permission" option (@brainsynder-Dev)
 - [f78fc52](https://github.com/brainsynder-Dev/SimplePets/commit/f78fc52bc1add0d54c8aa7d96cf3ed273ee63728) Re-added Pet Renaming via chat cancel (Must have not been moved over to this branch) (@brainsynder-Dev)
 - [a80c24e](https://github.com/brainsynder-Dev/SimplePets/commit/a80c24ede7de2ed120fdcc14fc40050d62f06f8f) Cleaned up the Teleport Event listener (@brainsynder-Dev)
 - [a46ffb8](https://github.com/brainsynder-Dev/SimplePets/commit/a46ffb8806f17f30ac0de85203369d34c9bcace5) Added `ItemBuilder#getName` method (@brainsynder-Dev)
@@ -141,3 +160,4 @@ Any other item customization is self explanatory (More Information will be added
 - [9de4609](https://github.com/brainsynder-Dev/SimplePets/commit/9de460908961609072d3c2af96e4e03102c5b3c5) Fixed issue with SQL on startup (Same as master branch) (@brainsynder-Dev)
 - [ad24393](https://github.com/brainsynder-Dev/SimplePets/commit/ad24393599c09d236f11343ee6462968e69a20b6) Fixed issue with the "Hat" setting (@brainsynder-Dev)
 - [74141ba](https://github.com/brainsynder-Dev/SimplePets/commit/74141ba56c70cfa16519d5054b7b9557dfab3ec7) API was moved (@brainsynder-Dev)
+
