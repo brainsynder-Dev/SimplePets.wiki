@@ -6,8 +6,7 @@ Any other item customization is self explanatory (More Information will be added
 
 ## Change Log
 
-### v4 Changes (Last Updated: 05/09/2018)
-`
+### v4 Changes (Last Updated: 05/18/2018)
 - [f6326da](https://github.com/brainsynder-Dev/SimplePets/commit/f6326dad9f32f259fbabd6327679471639914986) NPE fix for NPCs (@Thatsmusic99)
 - [021b09e](https://github.com/brainsynder-Dev/SimplePets/commit/021b09e131ba906936edcf944d1635e6527aced0) Added the reload arguments to the Console version (@brainsynder-Dev)
 - [7aecd27](https://github.com/brainsynder-Dev/SimplePets/commit/7aecd27de835666ba73dbfde44c0e1afbaaa8976) Just added some small 'translations' for the Flying movement (@brainsynder-Dev)
@@ -167,4 +166,3 @@ Any other item customization is self explanatory (More Information will be added
 - [9de4609](https://github.com/brainsynder-Dev/SimplePets/commit/9de460908961609072d3c2af96e4e03102c5b3c5) Fixed issue with SQL on startup (Same as master branch) (@brainsynder-Dev)
 - [ad24393](https://github.com/brainsynder-Dev/SimplePets/commit/ad24393599c09d236f11343ee6462968e69a20b6) Fixed issue with the "Hat" setting (@brainsynder-Dev)
 - [74141ba](https://github.com/brainsynder-Dev/SimplePets/commit/74141ba56c70cfa16519d5054b7b9557dfab3ec7) API was moved (@brainsynder-Dev)
-`
