@@ -7,6 +7,12 @@ Any other item customization is self explanatory (More Information will be added
 ## Change Log
 
 ### v4 Changes (Last Updated: 05/09/2018)
+`- [f6326da](https://github.com/brainsynder-Dev/SimplePets/commit/f6326dad9f32f259fbabd6327679471639914986) NPE fix for NPCs (@Thatsmusic99)
+- [021b09e](https://github.com/brainsynder-Dev/SimplePets/commit/021b09e131ba906936edcf944d1635e6527aced0) Added the reload arguments to the Console version (@brainsynder-Dev)
+- [7aecd27](https://github.com/brainsynder-Dev/SimplePets/commit/7aecd27de835666ba73dbfde44c0e1afbaaa8976) Just added some small 'translations' for the Flying movement (@brainsynder-Dev)
+- [466f71f](https://github.com/brainsynder-Dev/SimplePets/commit/466f71f1be40213be02632062525cd0f60c00ec8) Added arguments to the `/pet reload [pets|sql|inv|items]` command (@brainsynder-Dev)
+- [5a9120c](https://github.com/brainsynder-Dev/SimplePets/commit/5a9120cf35bbadb99f34b11263ad4f818d153f0c) Added a way to reload the Pet data via /pet reload (@brainsynder-Dev)
+- [b3db90c](https://github.com/brainsynder-Dev/SimplePets/commit/b3db90c8d6f01d23d0cdaec9fd656c124beb26ab) Fixed pets jumping stupidly high (@Thatsmusic99)
 - [a3fda2b](https://github.com/brainsynder-Dev/SimplePets/commit/a3fda2b08b7167285b613113e51c04a8bcdee711) Code tweak for PathfinderGoals (@Thatsmusic99)
 - [0bd7c42](https://github.com/brainsynder-Dev/SimplePets/commit/0bd7c42025bda239ce0459fc4a0d88a89aedad8c) (Small) update for Pet.java (mounting) (@Thatsmusic99)
 - [a538701](https://github.com/brainsynder-Dev/SimplePets/commit/a538701938ff87bf40cabef806318cec4e8ba185) Small fix (@brainsynder-Dev)
@@ -160,4 +166,4 @@ Any other item customization is self explanatory (More Information will be added
 - [9de4609](https://github.com/brainsynder-Dev/SimplePets/commit/9de460908961609072d3c2af96e4e03102c5b3c5) Fixed issue with SQL on startup (Same as master branch) (@brainsynder-Dev)
 - [ad24393](https://github.com/brainsynder-Dev/SimplePets/commit/ad24393599c09d236f11343ee6462968e69a20b6) Fixed issue with the "Hat" setting (@brainsynder-Dev)
 - [74141ba](https://github.com/brainsynder-Dev/SimplePets/commit/74141ba56c70cfa16519d5054b7b9557dfab3ec7) API was moved (@brainsynder-Dev)
-
+`
