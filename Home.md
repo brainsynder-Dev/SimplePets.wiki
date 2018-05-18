@@ -7,7 +7,8 @@ Any other item customization is self explanatory (More Information will be added
 ## Change Log
 
 ### v4 Changes (Last Updated: 05/09/2018)
-`- [f6326da](https://github.com/brainsynder-Dev/SimplePets/commit/f6326dad9f32f259fbabd6327679471639914986) NPE fix for NPCs (@Thatsmusic99)
+`
+- [f6326da](https://github.com/brainsynder-Dev/SimplePets/commit/f6326dad9f32f259fbabd6327679471639914986) NPE fix for NPCs (@Thatsmusic99)
 - [021b09e](https://github.com/brainsynder-Dev/SimplePets/commit/021b09e131ba906936edcf944d1635e6527aced0) Added the reload arguments to the Console version (@brainsynder-Dev)
 - [7aecd27](https://github.com/brainsynder-Dev/SimplePets/commit/7aecd27de835666ba73dbfde44c0e1afbaaa8976) Just added some small 'translations' for the Flying movement (@brainsynder-Dev)
 - [466f71f](https://github.com/brainsynder-Dev/SimplePets/commit/466f71f1be40213be02632062525cd0f60c00ec8) Added arguments to the `/pet reload [pets|sql|inv|items]` command (@brainsynder-Dev)
