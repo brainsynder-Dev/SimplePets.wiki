@@ -1,12 +1,31 @@
 Welcome to the SimplePets temporary wiki!
 * [Example of the "entity" item tag](https://gist.github.com/brainsynder-Dev/50627339d7ca22d256bc94c56492ed1e)
 * [Example of the "texture" item tag](https://gist.github.com/brainsynder-Dev/f8a269cb38a239823da7eb31f91db198)
-
+* [Permissions for v3.9 and below](https://gist.github.com/brainsynder-Dev/f58ea294397ad0227a6f14279a8ca01c)
+* [Data Permissions for v3.9 and below](https://gist.github.com/brainsynder-Dev/a911de4ca9973a425722e7ef44d9b2a4)
 Any other item customization is self explanatory (More Information will be added to this page)
 
 ## Change Log
 
-### v4 Changes (Last Updated: 05/18/2018)
+### v4 Changes (Last Updated: 05/22/2018)
+- [44aad42](https://github.com/brainsynder-Dev/SimplePets/commit/44aad42112a848f2d174733e89e011ae2172355b) Fixed the Witch 'isDrinking' DataItem not working (@brainsynder-Dev)
+- [d44de8a](https://github.com/brainsynder-Dev/SimplePets/commit/d44de8a8aff76a6f224e362fd87383f20633f5b0) Woops... forgot to change the datawatcher default to false (@brainsynder-Dev)
+- [7e646c7](https://github.com/brainsynder-Dev/SimplePets/commit/7e646c7b4949aba24d9196cc49b8cb1342de7407) Forgot to save the 'ArmsRaised' value (@brainsynder-Dev)
+- [b405d1b](https://github.com/brainsynder-Dev/SimplePets/commit/b405d1b07e73217b5afc3f688e0458668b1019a7) Renamed 'ArmsSwinging' to 'ArmsRaised' (@brainsynder-Dev)
+- [88a88e6](https://github.com/brainsynder-Dev/SimplePets/commit/88a88e692e55e89bfcd942c7222bcc6fee59e8a2) DataMenu Should print an error when it cant load a DataItem (@brainsynder-Dev)
+- [fe54edc](https://github.com/brainsynder-Dev/SimplePets/commit/fe54edc7d9c2fb0488a1c9740bac524f5be765ef) Fixed the Arms DataItem (@brainsynder-Dev)
+- [7585c66](https://github.com/brainsynder-Dev/SimplePets/commit/7585c660274f6b22f30a20318f94a2a619262907) Added 2 more translations (@brainsynder-Dev)
+- [6646382](https://github.com/brainsynder-Dev/SimplePets/commit/664638289082518d735c6a42c9ca4036bc4669c5) Added 'isArmsSwinging' and 'isArmsRaised' DataItems (@brainsynder-Dev)
+- [698d9e1](https://github.com/brainsynder-Dev/SimplePets/commit/698d9e12fe8a8145d9b7e6dff1095b53318a8651) Added 'isDrinkingPotion' option and DataItem (@brainsynder-Dev)
+- [f21bdb0](https://github.com/brainsynder-Dev/SimplePets/commit/f21bdb0fd0fb3633e6154197ebd851f065e2fb2f) Renamed DataWatchers (Now sorta match the ones from Forge) (@brainsynder-Dev)
+- [97d80a0](https://github.com/brainsynder-Dev/SimplePets/commit/97d80a07a8033bcd69cb29df53196047c2b1fcc3) Moved the ParrotController (Formerly CustomMoveFlying) (@brainsynder-Dev)
+- [3482f9c](https://github.com/brainsynder-Dev/SimplePets/commit/3482f9c01fa7154816bd15827ced5a404cdb40b6) Small cleanups and variable renames (for the travel method) (@brainsynder-Dev)
+- [7acc0ec](https://github.com/brainsynder-Dev/SimplePets/commit/7acc0ec8cb69a66f0b24198fe46142f1513cdca4) Translated Zombie DataWatchers also added ArmRaised methods (@brainsynder-Dev)
+- [e3e2fc1](https://github.com/brainsynder-Dev/SimplePets/commit/e3e2fc163c05e743b34b93d5641dd0f9bfeb0efb) Removed the '.idea' folder and contents (IntelliJ kept adding them even tho they are ignored) (@brainsynder-Dev)
+- [b233dd3](https://github.com/brainsynder-Dev/SimplePets/commit/b233dd31d08b6c0e8992fb634b3696d624426738) Added some translations in preparation for 1.13 update (to make it easier) (@brainsynder-Dev)
+- [5e08e77](https://github.com/brainsynder-Dev/SimplePets/commit/5e08e77dee279e9c4ddbc37eed07d53e84879b5a) Parrots no longer fall to the ground when their owner is in the air still (will stay flying) (@brainsynder-Dev)
+- [c118b2e](https://github.com/brainsynder-Dev/SimplePets/commit/c118b2ea5a0515eedbd9eb8a26a0e6127659ab7d) Updated README.md (@brainsynder-Dev)
+- [cff1c06](https://github.com/brainsynder-Dev/SimplePets/commit/cff1c06171da21a1d843707d944a1476d3de0534) Oops o.o (Wither data item fix) (@Thatsmusic99)
 - [f6326da](https://github.com/brainsynder-Dev/SimplePets/commit/f6326dad9f32f259fbabd6327679471639914986) NPE fix for NPCs (@Thatsmusic99)
 - [021b09e](https://github.com/brainsynder-Dev/SimplePets/commit/021b09e131ba906936edcf944d1635e6527aced0) Added the reload arguments to the Console version (@brainsynder-Dev)
 - [7aecd27](https://github.com/brainsynder-Dev/SimplePets/commit/7aecd27de835666ba73dbfde44c0e1afbaaa8976) Just added some small 'translations' for the Flying movement (@brainsynder-Dev)
