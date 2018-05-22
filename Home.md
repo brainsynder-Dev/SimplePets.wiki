@@ -3,6 +3,7 @@ Welcome to the SimplePets temporary wiki!
 * [Example of the "texture" item tag](https://gist.github.com/brainsynder-Dev/f8a269cb38a239823da7eb31f91db198)
 * [Permissions for v3.9 and below](https://gist.github.com/brainsynder-Dev/f58ea294397ad0227a6f14279a8ca01c)
 * [Data Permissions for v3.9 and below](https://gist.github.com/brainsynder-Dev/a911de4ca9973a425722e7ef44d9b2a4)
+
 Any other item customization is self explanatory (More Information will be added to this page)
 
 ## Change Log
