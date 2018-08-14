@@ -30,7 +30,6 @@ Permissions for 3.9 and below can be found [HERE](https://github.com/brainsynder
   - Pet.commands.summon.other
   - Pet.commands.remove.other
   - Pet.commands.inv.other
-  - Pet.commands.remove.other
   - Pet.commands.generate
   - Pet.commands.help
   - Pet.commands.list
