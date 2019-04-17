@@ -67,7 +67,8 @@ This list is not final More stuff might be added:
 >          → Pet.type.cat.data.*
 >          → Pet.type.cat.data.silent
 >          → Pet.type.cat.data.age
->          → Pet.type.cat.data.ocelot
+>          → Pet.type.cat.data.type
+>          → Pet.type.cat.data.collar
 >          → Pet.type.cat.data.sitting
 >          → Pet.type.cat.data.tame
 <span style="padding-left=4px"/> Pet.type.cavespider
@@ -240,6 +241,7 @@ This list is not final More stuff might be added:
 >          → Pet.type.mooshroom.data.*
 >          → Pet.type.mooshroom.data.silent
 >          → Pet.type.mooshroom.data.age
+>          → Pet.type.mooshroom.data.type
 <span style="padding-left=4px"/> Pet.type.mule
 >       • Pet.type.mule.fly
 >       • Pet.type.mule.hat
