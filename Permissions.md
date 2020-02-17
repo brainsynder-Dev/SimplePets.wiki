@@ -7,6 +7,7 @@ This list is not final More stuff might be added:
   - Pet.*
   - Pet.PetToMount
   - Pet.PetToHat
+  - Pet.FlyAll
   - Pet.type.*
   - Pet.type.passive
   - Pet.type.hostile
