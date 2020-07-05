@@ -28,6 +28,7 @@
 >      → "head_up" - type: boolean - default: false
 >      → "sitting" - type: boolean - default: false
 >      → "tame" - type: boolean - default: false
+>      → "sleep" - type: boolean - default: false
 
 # cave_spider
 >      → "silent" - type: boolean - default: false
@@ -84,7 +85,7 @@
 >      → "type" - type: String - default: RED
 >         target: https://github.com/brainsynder-Dev/SimplePets/blob/master/MAIN/src/main/java/simplepets/brainsynder/wrapper/FoxType.java
 >      → "sitting" - type: boolean - default: false
->      → "sleeping" - type: boolean - default: false
+>      → "sleep" - type: boolean - default: false
 >      → "headTilt" - type: boolean - default: false
 
 # ghast
@@ -96,6 +97,11 @@
 
 # guardian
 >      → "silent" - type: boolean - default: false
+
+# hoglin
+>      → "silent" - type: boolean - default: false
+>      → "age" - type: boolean - default: false
+>      → "shaking" - type: boolean - default: false
 
 # horse
 >      → "silent" - type: boolean - default: false
@@ -187,6 +193,13 @@
 >      → "age" - type: boolean - default: false
 >      → "saddle" - type: boolean - default: false
 
+# piglin
+>      → "silent" - type: boolean - default: false
+>      → "age" - type: boolean - default: false
+>      → "dancing" - type: boolean - default: false
+>      → "shaking" - type: boolean - default: false
+>      → "charging" - type: boolean - default: false
+
 # pigman
 >      → "silent" - type: boolean - default: false
 >      → "age" - type: boolean - default: false
@@ -194,6 +207,8 @@
 >      → "shaking" - type: boolean - default: false
 
 # pillager
+>      → "silent" - type: boolean - default: false
+
 # polarbear
 >      → "silent" - type: boolean - default: false
 >      → "age" - type: boolean - default: false
@@ -211,6 +226,8 @@
 >         target: https://github.com/brainsynder-Dev/SimplePets/blob/master/MAIN/src/main/java/simplepets/brainsynder/wrapper/RabbitType.java
 
 # ravager
+>      → "silent" - type: boolean - default: false
+
 # salmon
 >      → "silent" - type: boolean - default: false
 
@@ -262,6 +279,11 @@
 # stray
 >      → "silent" - type: boolean - default: false
 >      → "arms" - type: boolean - default: false
+
+# strider
+>      → "silent" - type: boolean - default: false
+>      → "age" - type: boolean - default: false
+>      → "saddle" - type: boolean - default: false
 
 # trader_llama
 >      → "silent" - type: boolean - default: false
@@ -331,6 +353,10 @@
 >      → "tame" - type: boolean - default: false
 >      → "tilt" - type: boolean - default: false
 
+# zoglin
+>      → "silent" - type: boolean - default: false
+>      → "age" - type: boolean - default: false
+
 # zombie
 >      → "silent" - type: boolean - default: false
 >      → "age" - type: boolean - default: false
@@ -356,5 +382,10 @@
 >         target: 1,2,3,4
 >      → "arms" - type: boolean - default: false
 >      → "shaking" - type: boolean - default: false
+
+# zombified_piglin
+>      → "silent" - type: boolean - default: false
+>      → "age" - type: boolean - default: false
+>      → "arms" - type: boolean - default: false
 
 
