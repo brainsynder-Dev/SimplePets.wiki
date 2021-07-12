@@ -3,14 +3,18 @@
 ➤ Thanks to 1.17 the minimum Java version is set to `Java 16`<br><br>
 ➤ If you are getting older versions of the plugin then those versions are labeled for the spigot version used and they all use `Java 8`
 
-## Where can I get all the versions?
-➤ 
-➤ 
-➤ 
-➤ 
-➤ 
-➤ 
-➤ 
+## Where can I get all the versions? `(Last Updated: July 12th 2021)`
+➤ [1.17.1](https://ci.pluginwiki.us/job/SimplePets_v5/lastSuccessfulBuild/artifact/Version_1.17.1/target/SimplePets-1.17.1.jar)<br>
+➤ [1.17](https://ci.pluginwiki.us/job/SimplePets_v5/lastSuccessfulBuild/artifact/Version_1.17/target/SimplePets-1.17.jar)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.16.4 | 1.16.5](https://ci.pluginwiki.us/job/SimplePets-Experimental/lastSuccessfulBuild/artifact/v1_16_R3/target/SimplePets-1.16.4.jar) [_**OUTDATED | PARTIALLY SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.16.3](https://ci.pluginwiki.us/job/SimplePets-Experimental/lastSuccessfulBuild/artifact/v1_16_R2/target/SimplePets-1.16.3.jar) [_**OUTDATED | PARTIALLY SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.16](https://ci.pluginwiki.us/job/SimplePets-Experimental/lastSuccessfulBuild/artifact/v1_16_R1/target/SimplePets-1.16.jar) [_**OUTDATED | PARTIALLY SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.15](https://ci.pluginwiki.us/job/SimplePets-Experimental/lastSuccessfulBuild/artifact/v1_15_R1/target/SimplePets-1.15.jar) [_**OUTDATED | PARTIALLY SUPPORTED**_]<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.14](https://ci.pluginwiki.us/job/SimplePets/lastSuccessfulBuild/artifact/v1_14_R1/target/SimplePets-1.14.jar) [_**OUTDATED | NOT SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.13.2](https://ci.pluginwiki.us/job/SimplePets/lastSuccessfulBuild/artifact/v1_13_R2/target/SimplePets-1.13.2.jar) [_**OUTDATED | NOT SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.13](https://ci.pluginwiki.us/job/SimplePets/lastSuccessfulBuild/artifact/v1_13_R1/target/SimplePets-1.13.jar) [_**OUTDATED | NOT SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.12](https://ci.pluginwiki.us/job/SimplePets/lastSuccessfulBuild/artifact/v1_12_R1/target/SimplePets-1.12.jar) [_**OUTDATED | NOT SUPPORTED**_]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;➤ [1.11](https://ci.pluginwiki.us/job/SimplePets/lastSuccessfulBuild/artifact/v1_11_R1/target/SimplePets-1.11.jar) [_**OUTDATED | NOT SUPPORTED**_]
 
 ## Installation
 ➤ Download the plugin off the spigot site (or from the [JENKINS](https://ci.pluginwiki.us/job/SimplePets_v5/) site)<br>
