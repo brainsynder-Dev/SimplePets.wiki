@@ -3,6 +3,14 @@
 ➤ Thanks to 1.17 the minimum Java version is set to `Java 16`<br><br>
 ➤ If you are getting older versions of the plugin then those versions are labeled for the spigot version used and they all use `Java 8`
 
+## Where can I get all the versions?
+➤ 
+➤ 
+➤ 
+➤ 
+➤ 
+➤ 
+➤ 
 
 ## Installation
 ➤ Download the plugin off the spigot site (or from the [JENKINS](https://ci.pluginwiki.us/job/SimplePets_v5/) site)<br>
