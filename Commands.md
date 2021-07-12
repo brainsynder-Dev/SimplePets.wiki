@@ -6,8 +6,8 @@ This a full list of plugin subcommands in v5 of SimplePets, including all of the
 
 ### Normal Commands
 - /pet summon
-- /pet modify [player] \<type> \<nbt>
-- /pet remove [type]
+- /pet modify
+- /pet remove
 - /pet list
 - /pet gui [player]
 - /pet data [player] \<type>
@@ -33,4 +33,57 @@ This a full list of plugin subcommands in v5 of SimplePets, including all of the
 - `[player]` - the player that will have the pet summoned. If this is not specified, the player running the command will have the pet summoned for them.
 - `[nbt]` - TODO
 
+***
+
 ### `/pet modify`
+**Usage:** /pet modify [player] \<type> \<nbt>  
+**Description:** Modifies the selected player's pet.  
+**Permission:** pet.commands.modify  
+**Arguments:**
+- `[player]` - the player that will have their pet modified. If this is not specified, the player running the command will have their own pet modified.
+- `<type>` - the pet type to be modified.
+- `<nbt>` - TODO
+
+***
+
+### `/pet remove`
+**Usage:** /pet remove [type]  
+**Description:** Removes your pet(s) or another player's.  
+**Permission:** pet.commands.remove  
+**Arguments:**
+- `[type]` - the pet type to be removed. If this is not specified, all pets are removed.
+
+***
+
+### `/pet list`
+**Usage:** /pet list  
+**Description:** Lists all the different pet types you can summon.  
+**Permission:** pet.commands.list  
+
+***
+
+### `/pet gui`
+**Usage:** /pet gui [player]  
+**Description:** Opens the pet GUI for either yourself or another player.  
+**Permission:** pet.commands.gui  
+**Arguments:**
+- `[player]` - the player to have the GUI opened. If none is specified, it will open for the player running the command.
+
+***
+
+### `/pet data`
+**Usage:** /pet data [player] \<type>  
+**Description:** Opens the pet data GUI to customize your pet.  
+**Permission:** pet.commands.data  
+**Arguments:**
+- `[player]` - the player to have the GUI opened. If none is specified, it will open for the player running the command.
+- `<type>` - the pet to have the data GUI opened for.
+
+***
+
+### `/pet rename`
+**Usage:** /pet rename [player] \<type> [name]  
+**Description:** Renames the selected pet type.  
+**Permission:** pet.commands.rename  
+**Arguments:**
+- `[player]` - the player to have their pet renamed. If none is specified, the player running the command will instead have their pet renamed.
