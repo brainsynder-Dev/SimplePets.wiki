@@ -1,41 +1,59 @@
 ```yaml
-    pet.commands.summon: # Grants access to the /pet summon command
+    pet.amount.bypass:  # This permission bypasses the limit of how many pets can be spawned
+        default: op
+    pet.amount.<number>:  # This permission sets how many pets the player can have spawned
+        default: false
+    pet.name.bypass:  # This permission bypasses any of the pet renaming checks
+        default: op
+    pet.name.color:  # This permission is to allow players to add color codes when renaming their pet
+        default: true
+    pet.name.color.hex:  # This permission is to allow players to add HEX color codes when renaming their pet (Eg: &#FFFFFF)
+        default: op
+
+
+    pet.commands.summon: # Grants access to the '/pet summon' command
         default: true # Allows players to use them by default
 
-    pet.commands.modify: # Grants access to the /pet modify command
+    pet.commands.modify: # Grants access to the '/pet modify' command
         default: false # Not given to players by default
 
-    pet.commands.remove: # Grants access to the /pet remove command
+    pet.commands.remove: # Grants access to the '/pet remove' command
         default: true # Allows players to use them by default
 
-    pet.commands.list: # Grants access to the /pet list command
+    pet.commands.list: # Grants access to the '/pet list' command
         default: true # Allows players to use them by default
 
-    pet.commands.gui: # Grants access to the /pet gui command
+    pet.commands.gui: # Grants access to the '/pet gui' command
         default: true # Allows players to use them by default
 
-    pet.commands.rename: # Grants access to the /pet rename command
+    pet.commands.data: # Grants access to the '/pet data' command
         default: true # Allows players to use them by default
 
-    pet.commands.purchased: # Grants access to the /pet purchased command
+    pet.commands.rename: # Grants access to the '/pet rename' command
+        default: true # Allows players to use them by default
+
+    pet.commands.purchased: # Grants access to the '/pet purchased' command
         default: false # Not given to players by default
 
-    pet.commands.generator: # Grants access to the /pet generator command
+    pet.commands.permissions: # Grants access to the '/pet permissions' command
         default: op # Only Operators should be given this permission
 
-    pet.commands.regenerate: # Grants access to the /pet regenerate command
+    pet.commands.regenerate: # Grants access to the '/pet regenerate' command
         default: op # Only Operators should be given this permission
 
-    pet.commands.debug: # Grants access to the /pet debug command
+    pet.commands.debug: # Grants access to the '/pet debug' command
         default: op # Only Operators should be given this permission
 
-    pet.commands.addon: # Grants access to the /pet addon command
+    pet.commands.addon: # Grants access to the '/pet addon' command
         default: op # Only Operators should be given this permission
 
-    pet.commands.database: # Grants access to the /pet database command
+    pet.commands.database: # Grants access to the '/pet database' command
         default: op # Only Operators should be given this permission
 
-    pet.commands.issue_report: # Grants access to the /pet report command
+    pet.commands.reload: # Grants access to the '/pet reload' command
+        default: op # Only Operators should be given this permission
+
+    pet.commands.issue_report: # Grants access to the '/pet report' command
         default: op # Only Operators should be given this permission
 
 
@@ -53,14 +71,18 @@
             pet.commands.remove.other: true  # Will allow the player to spawn/change other players data
             pet.commands.list: true
             pet.commands.gui: true
+            pet.commands.gui.other: true  # Will allow the player to spawn/change other players data
+            pet.commands.data: true
+            pet.commands.data.other: true  # Will allow the player to spawn/change other players data
             pet.commands.rename: true
             pet.commands.rename.other: true  # Will allow the player to spawn/change other players data
             pet.commands.purchased: true
-            pet.commands.generator: true
+            pet.commands.permissions: true
             pet.commands.regenerate: true
             pet.commands.debug: true
             pet.commands.addon: true
             pet.commands.database: true
+            pet.commands.reload: true
             pet.commands.issue_report: true
 
 
@@ -902,19 +924,27 @@
     pet.type.armorstand.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.armorstand.data.frozen: true
+            pet.type.armorstand.data.burning: true
             pet.type.armorstand.data.silent: true
 
 
     pet.type.axolotl.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.axolotl.data.frozen: true
+            pet.type.axolotl.data.burning: true
             pet.type.axolotl.data.silent: true
+            pet.type.axolotl.data.baby: true
             pet.type.axolotl.data.variant: true
+            pet.type.axolotl.data.playing_dead: true
 
 
     pet.type.bat.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.bat.data.frozen: true
+            pet.type.bat.data.burning: true
             pet.type.bat.data.silent: true
             pet.type.bat.data.hanging: true
 
@@ -922,6 +952,8 @@
     pet.type.bee.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.bee.data.frozen: true
+            pet.type.bee.data.burning: true
             pet.type.bee.data.silent: true
             pet.type.bee.data.baby: true
             pet.type.bee.data.angry: true
@@ -933,13 +965,16 @@
     pet.type.blaze.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
-            pet.type.blaze.data.silent: true
+            pet.type.blaze.data.frozen: true
             pet.type.blaze.data.burning: true
+            pet.type.blaze.data.silent: true
 
 
     pet.type.cat.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.cat.data.frozen: true
+            pet.type.cat.data.burning: true
             pet.type.cat.data.silent: true
             pet.type.cat.data.baby: true
             pet.type.cat.data.tamed: true
@@ -953,12 +988,16 @@
     pet.type.cavespider.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.cavespider.data.frozen: true
+            pet.type.cavespider.data.burning: true
             pet.type.cavespider.data.silent: true
 
 
     pet.type.chicken.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.chicken.data.frozen: true
+            pet.type.chicken.data.burning: true
             pet.type.chicken.data.silent: true
             pet.type.chicken.data.baby: true
 
@@ -966,12 +1005,16 @@
     pet.type.cod.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.cod.data.frozen: true
+            pet.type.cod.data.burning: true
             pet.type.cod.data.silent: true
 
 
     pet.type.cow.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.cow.data.frozen: true
+            pet.type.cow.data.burning: true
             pet.type.cow.data.silent: true
             pet.type.cow.data.baby: true
 
@@ -979,6 +1022,8 @@
     pet.type.creeper.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.creeper.data.frozen: true
+            pet.type.creeper.data.burning: true
             pet.type.creeper.data.silent: true
             pet.type.creeper.data.powered: true
 
@@ -986,12 +1031,16 @@
     pet.type.dolphin.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.dolphin.data.frozen: true
+            pet.type.dolphin.data.burning: true
             pet.type.dolphin.data.silent: true
 
 
     pet.type.donkey.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.donkey.data.frozen: true
+            pet.type.donkey.data.burning: true
             pet.type.donkey.data.silent: true
             pet.type.donkey.data.baby: true
             pet.type.donkey.data.chest: true
@@ -1002,6 +1051,8 @@
     pet.type.drowned.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.drowned.data.frozen: true
+            pet.type.drowned.data.burning: true
             pet.type.drowned.data.silent: true
             pet.type.drowned.data.baby: true
             pet.type.drowned.data.raised_arms: true
@@ -1011,12 +1062,16 @@
     pet.type.elderguardian.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.elderguardian.data.frozen: true
+            pet.type.elderguardian.data.burning: true
             pet.type.elderguardian.data.silent: true
 
 
     pet.type.enderman.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.enderman.data.frozen: true
+            pet.type.enderman.data.burning: true
             pet.type.enderman.data.silent: true
             pet.type.enderman.data.screaming: true
 
@@ -1024,12 +1079,16 @@
     pet.type.endermite.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.endermite.data.frozen: true
+            pet.type.endermite.data.burning: true
             pet.type.endermite.data.silent: true
 
 
     pet.type.evoker.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.evoker.data.frozen: true
+            pet.type.evoker.data.burning: true
             pet.type.evoker.data.silent: true
             pet.type.evoker.data.spell: true
 
@@ -1037,6 +1096,8 @@
     pet.type.fox.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.fox.data.frozen: true
+            pet.type.fox.data.burning: true
             pet.type.fox.data.silent: true
             pet.type.fox.data.baby: true
             pet.type.fox.data.sleep: true
@@ -1049,6 +1110,8 @@
     pet.type.ghast.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.ghast.data.frozen: true
+            pet.type.ghast.data.burning: true
             pet.type.ghast.data.silent: true
             pet.type.ghast.data.screaming: true
 
@@ -1056,30 +1119,42 @@
     pet.type.giant.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.giant.data.frozen: true
+            pet.type.giant.data.burning: true
             pet.type.giant.data.silent: true
 
 
     pet.type.glowsquid.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.glowsquid.data.frozen: true
+            pet.type.glowsquid.data.burning: true
             pet.type.glowsquid.data.silent: true
+            pet.type.glowsquid.data.glowing: true
 
 
     pet.type.goat.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.goat.data.frozen: true
+            pet.type.goat.data.burning: true
             pet.type.goat.data.silent: true
+            pet.type.goat.data.baby: true
 
 
     pet.type.guardian.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.guardian.data.frozen: true
+            pet.type.guardian.data.burning: true
             pet.type.guardian.data.silent: true
 
 
     pet.type.hoglin.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.hoglin.data.frozen: true
+            pet.type.hoglin.data.burning: true
             pet.type.hoglin.data.silent: true
             pet.type.hoglin.data.baby: true
             pet.type.hoglin.data.shaking: true
@@ -1088,6 +1163,8 @@
     pet.type.horse.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.horse.data.frozen: true
+            pet.type.horse.data.burning: true
             pet.type.horse.data.silent: true
             pet.type.horse.data.baby: true
             pet.type.horse.data.eating: true
@@ -1100,6 +1177,8 @@
     pet.type.husk.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.husk.data.frozen: true
+            pet.type.husk.data.burning: true
             pet.type.husk.data.silent: true
             pet.type.husk.data.baby: true
             pet.type.husk.data.raised_arms: true
@@ -1109,6 +1188,8 @@
     pet.type.illusioner.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.illusioner.data.frozen: true
+            pet.type.illusioner.data.burning: true
             pet.type.illusioner.data.silent: true
             pet.type.illusioner.data.spell: true
 
@@ -1116,12 +1197,16 @@
     pet.type.irongolem.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.irongolem.data.frozen: true
+            pet.type.irongolem.data.burning: true
             pet.type.irongolem.data.silent: true
 
 
     pet.type.llama.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.llama.data.frozen: true
+            pet.type.llama.data.burning: true
             pet.type.llama.data.silent: true
             pet.type.llama.data.baby: true
             pet.type.llama.data.chest: true
@@ -1133,6 +1218,8 @@
     pet.type.magmacube.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.magmacube.data.frozen: true
+            pet.type.magmacube.data.burning: true
             pet.type.magmacube.data.silent: true
             pet.type.magmacube.data.size: true
 
@@ -1140,6 +1227,8 @@
     pet.type.mooshroom.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.mooshroom.data.frozen: true
+            pet.type.mooshroom.data.burning: true
             pet.type.mooshroom.data.silent: true
             pet.type.mooshroom.data.baby: true
             pet.type.mooshroom.data.type: true
@@ -1148,6 +1237,8 @@
     pet.type.mule.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.mule.data.frozen: true
+            pet.type.mule.data.burning: true
             pet.type.mule.data.silent: true
             pet.type.mule.data.baby: true
             pet.type.mule.data.chest: true
@@ -1158,6 +1249,8 @@
     pet.type.ocelot.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.ocelot.data.frozen: true
+            pet.type.ocelot.data.burning: true
             pet.type.ocelot.data.silent: true
             pet.type.ocelot.data.baby: true
 
@@ -1165,6 +1258,8 @@
     pet.type.panda.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.panda.data.frozen: true
+            pet.type.panda.data.burning: true
             pet.type.panda.data.silent: true
             pet.type.panda.data.baby: true
             pet.type.panda.data.type: true
@@ -1176,6 +1271,8 @@
     pet.type.parrot.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.parrot.data.frozen: true
+            pet.type.parrot.data.burning: true
             pet.type.parrot.data.silent: true
             pet.type.parrot.data.rainbow: true
             pet.type.parrot.data.tamed: true
@@ -1186,6 +1283,8 @@
     pet.type.phantom.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.phantom.data.frozen: true
+            pet.type.phantom.data.burning: true
             pet.type.phantom.data.silent: true
             pet.type.phantom.data.size: true
 
@@ -1193,6 +1292,8 @@
     pet.type.pig.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.pig.data.frozen: true
+            pet.type.pig.data.burning: true
             pet.type.pig.data.silent: true
             pet.type.pig.data.baby: true
             pet.type.pig.data.saddled: true
@@ -1201,6 +1302,8 @@
     pet.type.piglin.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.piglin.data.frozen: true
+            pet.type.piglin.data.burning: true
             pet.type.piglin.data.silent: true
             pet.type.piglin.data.baby: true
             pet.type.piglin.data.charging: true
@@ -1211,6 +1314,8 @@
     pet.type.piglinbrute.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.piglinbrute.data.frozen: true
+            pet.type.piglinbrute.data.burning: true
             pet.type.piglinbrute.data.silent: true
             pet.type.piglinbrute.data.shaking: true
 
@@ -1218,12 +1323,16 @@
     pet.type.pillager.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.pillager.data.frozen: true
+            pet.type.pillager.data.burning: true
             pet.type.pillager.data.silent: true
 
 
     pet.type.polarbear.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.polarbear.data.frozen: true
+            pet.type.polarbear.data.burning: true
             pet.type.polarbear.data.silent: true
             pet.type.polarbear.data.baby: true
             pet.type.polarbear.data.standing: true
@@ -1232,6 +1341,8 @@
     pet.type.pufferfish.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.pufferfish.data.frozen: true
+            pet.type.pufferfish.data.burning: true
             pet.type.pufferfish.data.silent: true
             pet.type.pufferfish.data.size: true
 
@@ -1239,6 +1350,8 @@
     pet.type.rabbit.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.rabbit.data.frozen: true
+            pet.type.rabbit.data.burning: true
             pet.type.rabbit.data.silent: true
             pet.type.rabbit.data.baby: true
             pet.type.rabbit.data.variant: true
@@ -1247,6 +1360,8 @@
     pet.type.ravager.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.ravager.data.frozen: true
+            pet.type.ravager.data.burning: true
             pet.type.ravager.data.silent: true
             pet.type.ravager.data.chomping: true
 
@@ -1254,12 +1369,16 @@
     pet.type.salmon.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.salmon.data.frozen: true
+            pet.type.salmon.data.burning: true
             pet.type.salmon.data.silent: true
 
 
     pet.type.sheep.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.sheep.data.frozen: true
+            pet.type.sheep.data.burning: true
             pet.type.sheep.data.silent: true
             pet.type.sheep.data.baby: true
             pet.type.sheep.data.color: true
@@ -1270,6 +1389,8 @@
     pet.type.shulker.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.shulker.data.frozen: true
+            pet.type.shulker.data.burning: true
             pet.type.shulker.data.silent: true
             pet.type.shulker.data.color: true
             pet.type.shulker.data.rainbow: true
@@ -1279,12 +1400,16 @@
     pet.type.silverfish.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.silverfish.data.frozen: true
+            pet.type.silverfish.data.burning: true
             pet.type.silverfish.data.silent: true
 
 
     pet.type.skeleton.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.skeleton.data.frozen: true
+            pet.type.skeleton.data.burning: true
             pet.type.skeleton.data.silent: true
             pet.type.skeleton.data.raised_arms: true
 
@@ -1292,6 +1417,8 @@
     pet.type.skeletonhorse.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.skeletonhorse.data.frozen: true
+            pet.type.skeletonhorse.data.burning: true
             pet.type.skeletonhorse.data.silent: true
             pet.type.skeletonhorse.data.baby: true
             pet.type.skeletonhorse.data.eating: true
@@ -1301,6 +1428,8 @@
     pet.type.slime.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.slime.data.frozen: true
+            pet.type.slime.data.burning: true
             pet.type.slime.data.silent: true
             pet.type.slime.data.size: true
 
@@ -1308,6 +1437,8 @@
     pet.type.snowman.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.snowman.data.frozen: true
+            pet.type.snowman.data.burning: true
             pet.type.snowman.data.silent: true
             pet.type.snowman.data.pumpkin: true
 
@@ -1315,18 +1446,24 @@
     pet.type.spider.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.spider.data.frozen: true
+            pet.type.spider.data.burning: true
             pet.type.spider.data.silent: true
 
 
     pet.type.squid.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.squid.data.frozen: true
+            pet.type.squid.data.burning: true
             pet.type.squid.data.silent: true
 
 
     pet.type.stray.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.stray.data.frozen: true
+            pet.type.stray.data.burning: true
             pet.type.stray.data.silent: true
             pet.type.stray.data.raised_arms: true
 
@@ -1334,6 +1471,8 @@
     pet.type.strider.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.strider.data.frozen: true
+            pet.type.strider.data.burning: true
             pet.type.strider.data.silent: true
             pet.type.strider.data.baby: true
             pet.type.strider.data.saddled: true
@@ -1342,6 +1481,8 @@
     pet.type.traderllama.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.traderllama.data.frozen: true
+            pet.type.traderllama.data.burning: true
             pet.type.traderllama.data.silent: true
             pet.type.traderllama.data.baby: true
             pet.type.traderllama.data.chest: true
@@ -1352,12 +1493,16 @@
     pet.type.tropicalfish.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.tropicalfish.data.frozen: true
+            pet.type.tropicalfish.data.burning: true
             pet.type.tropicalfish.data.silent: true
 
 
     pet.type.turtle.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.turtle.data.frozen: true
+            pet.type.turtle.data.burning: true
             pet.type.turtle.data.silent: true
             pet.type.turtle.data.baby: true
 
@@ -1365,6 +1510,8 @@
     pet.type.vex.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.vex.data.frozen: true
+            pet.type.vex.data.burning: true
             pet.type.vex.data.silent: true
             pet.type.vex.data.powered: true
 
@@ -1372,6 +1519,8 @@
     pet.type.villager.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.villager.data.frozen: true
+            pet.type.villager.data.burning: true
             pet.type.villager.data.silent: true
             pet.type.villager.data.baby: true
             pet.type.villager.data.shaking: true
@@ -1383,6 +1532,8 @@
     pet.type.vindicator.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.vindicator.data.frozen: true
+            pet.type.vindicator.data.burning: true
             pet.type.vindicator.data.silent: true
             pet.type.vindicator.data.johnny: true
 
@@ -1390,18 +1541,24 @@
     pet.type.wanderingtrader.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.wanderingtrader.data.frozen: true
+            pet.type.wanderingtrader.data.burning: true
             pet.type.wanderingtrader.data.silent: true
 
 
     pet.type.warden.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.warden.data.frozen: true
+            pet.type.warden.data.burning: true
             pet.type.warden.data.silent: true
 
 
     pet.type.witch.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.witch.data.frozen: true
+            pet.type.witch.data.burning: true
             pet.type.witch.data.silent: true
             pet.type.witch.data.potion: true
 
@@ -1409,6 +1566,8 @@
     pet.type.wither.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.wither.data.frozen: true
+            pet.type.wither.data.burning: true
             pet.type.wither.data.silent: true
             pet.type.wither.data.shielded: true
             pet.type.wither.data.small: true
@@ -1417,6 +1576,8 @@
     pet.type.witherskeleton.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.witherskeleton.data.frozen: true
+            pet.type.witherskeleton.data.burning: true
             pet.type.witherskeleton.data.silent: true
             pet.type.witherskeleton.data.raised_arms: true
 
@@ -1424,6 +1585,8 @@
     pet.type.wolf.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.wolf.data.frozen: true
+            pet.type.wolf.data.burning: true
             pet.type.wolf.data.silent: true
             pet.type.wolf.data.baby: true
             pet.type.wolf.data.tamed: true
@@ -1437,6 +1600,8 @@
     pet.type.zoglin.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.zoglin.data.frozen: true
+            pet.type.zoglin.data.burning: true
             pet.type.zoglin.data.silent: true
             pet.type.zoglin.data.baby: true
 
@@ -1444,6 +1609,8 @@
     pet.type.zombie.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.zombie.data.frozen: true
+            pet.type.zombie.data.burning: true
             pet.type.zombie.data.silent: true
             pet.type.zombie.data.baby: true
             pet.type.zombie.data.raised_arms: true
@@ -1453,6 +1620,8 @@
     pet.type.zombiehorse.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.zombiehorse.data.frozen: true
+            pet.type.zombiehorse.data.burning: true
             pet.type.zombiehorse.data.silent: true
             pet.type.zombiehorse.data.baby: true
             pet.type.zombiehorse.data.eating: true
@@ -1462,6 +1631,8 @@
     pet.type.zombievillager.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.zombievillager.data.frozen: true
+            pet.type.zombievillager.data.burning: true
             pet.type.zombievillager.data.silent: true
             pet.type.zombievillager.data.baby: true
             pet.type.zombievillager.data.raised_arms: true
@@ -1474,8 +1645,9 @@
     pet.type.zombifiedpiglin.data.*:  # Grants access to all the data permissions for this pet
         default: false
         children:
+            pet.type.zombifiedpiglin.data.frozen: true
+            pet.type.zombifiedpiglin.data.burning: true
             pet.type.zombifiedpiglin.data.silent: true
             pet.type.zombifiedpiglin.data.baby: true
             pet.type.zombifiedpiglin.data.raised_arms: true
-
 ```
