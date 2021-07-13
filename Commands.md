@@ -12,22 +12,22 @@ This a full list of plugin subcommands in v5 of SimplePets, including all of the
 - /pet gui [player]
 - /pet data [player] \<type>
 - /pet rename [player] \<type> [name]
-- /pet purchased \<add|remove|list> \<player> [type]
 
 ### Administrator Commands
+- /pet purchased \<add|remove|list> \<player> [type]
 - /pet permissions
 - /pet regenerate \<selector> [type]
 - /pet debug
 - /pet addon
 - /pet database
 - /pet reload [selector]
-- /pet reload \<issue title>
+- /pet report \<issue title>
 
 # Normal Commands
 ### `/pet summon`
 **Usage:** /pet summon \<type> [player] [nbt]  
 **Description:** Spawns a pet for the player running the command or the selected player.  
-**Permission:** pet.commands.summon  
+**Permission:** `pet.commands.summon`  
 **Arguments:**
 - `<type>` - the pet type to be summoned.
 - `[player]` - the player that will have the pet summoned. If this is not specified, the player running the command will have the pet summoned for them.
@@ -38,7 +38,7 @@ This a full list of plugin subcommands in v5 of SimplePets, including all of the
 ### `/pet modify`
 **Usage:** /pet modify [player] \<type> \<nbt>  
 **Description:** Modifies the selected player's pet.  
-**Permission:** pet.commands.modify  
+**Permission:** `pet.commands.modify`  
 **Arguments:**
 - `[player]` - the player that will have their pet modified. If this is not specified, the player running the command will have their own pet modified.
 - `<type>` - the pet type to be modified.
@@ -87,3 +87,40 @@ This a full list of plugin subcommands in v5 of SimplePets, including all of the
 **Permission:** pet.commands.rename  
 **Arguments:**
 - `[player]` - the player to have their pet renamed. If none is specified, the player running the command will instead have their pet renamed.
+- `<type>` - the pet type to be renamed.
+- `[name]` - the name to be applied. If none is specified, you will be prompted to choose a name.
+
+***
+# Administrator Commands
+### `/pet purchased`
+**Usage:** /pet purchased \<add|remove|list> \<player> [type]  
+**Description:** Controls what pets a given player has purchased.  
+**Permission:** pet.commands.purchased  
+
+***
+
+### `/pet permissions`
+
+***
+
+### `/pet regenerate`
+
+***
+
+### `/pet debug`
+
+***
+
+### `/pet addon`
+
+***
+
+### `/pet database`
+
+***
+
+### `/pet reload`
+
+***
+
+### `/pet report`
