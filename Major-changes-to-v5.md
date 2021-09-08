@@ -17,6 +17,8 @@ Addons can be installed via the IN-GAME installer (`/pet addon` then click the "
 ### How is the player/pet data stored now?
 So with the re-code came with an overhaul of how the player/pet data is handled, We have choose to use SQLite (if MySQL is set to `false`) this way all the data is stored in one central location and can be easily managed.
 
+**NOTE:** _Your old SQL data is not currently able to be migrated to the new system_
+
 This also helps to keep the code consistent so we don't repeat code when we do not need to.
 
 ***
@@ -56,7 +58,6 @@ A total of 4 different ways to change your pets name were added, and those are C
 ***
 
 ## Features Still Missing
-- Pet Riding
-- WorldGuard/WorldBorder/PlotsSquared support
+- WorldBorder support (Will be made an addon)
 - Pet Item Storage
 - And a slew of config options have no actual use yet
