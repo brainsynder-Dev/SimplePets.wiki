@@ -6,4 +6,4 @@
 
 - [Home](https://github.com/brainsynder-Dev/SimplePets/wiki)
 - [Major v5 changes](https://github.com/brainsynder-Dev/SimplePets/wiki/Major-changes-to-v5)
-
+- [Command System Redesign](https://github.com/brainsynder-Dev/SimplePets/wiki/Command-Changes)
